@@ -2,7 +2,7 @@
 
 Every UK finance **spring week** and **summer internship** we track: investment banks, boutiques, asset managers, hedge funds, private equity and trading firms. Opening dates, deadlines and links, updated every day from [Veleta Finance](https://veletafinance.com/?ref=github).
 
-**259 programmes** · 49 open now · 43 opening soon · last checked 11 Dec 2026
+**259 programmes** · 51 open now · 41 opening soon · last checked 11 Dec 2026
 
 - Dates marked `~` are estimates based on when the programme opened last year.
 - Many firms review applications on a rolling basis, so apply soon after a programme opens.
@@ -30,15 +30,15 @@ For first-year students (or second-years on four-year courses).
 | **Barclays** | Discovery Programme 2027 | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/barclays-discovery-programme-2027/?ref=github) |
 | **Citi** | 2027 Spring Insight, 1st Year Programme | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/citi-2027-spring-insight-1st-year-programme/?ref=github) |
 | **Citi** | Black Heritage Insight Programme (Black Heritage) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/citi-black-heritage-insight-programme/?ref=github) |
+| **DRW** | Discover DRW | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/drw-discover-drw/?ref=github) |
 | **Dare** | Spring Insight Week 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/dare-spring-insight-week-2027/?ref=github) |
 | **GIC** | GIC INSPIRES Women Mentorship Programme (Women) | Asset management | Open now | – | [Details](https://veletafinance.com/internships/gic-gic-inspires-women-mentorship-programme/?ref=github) |
 | **GSA Capital** | Insight Programme 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/gsa-capital-insight-programme-2027/?ref=github) |
 | **Maven Securities** | Trading Spring Week | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/maven-securities-trading-spring-week/?ref=github) |
 | **Perella Weinberg** | 2027 Advisory Prep Programme (BAME/LGBT/Women) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/perella-weinberg-2027-advisory-prep-programme/?ref=github) |
 | **RBC Capital Markets** | STEM into Spring (STEM or diversity organisation) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/rbc-capital-markets-stem-into-spring/?ref=github) |
+| **RBC Capital Markets** | 2027 Spring Insight Programme | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/rbc-capital-markets-2027-spring-insight-programme/?ref=github) |
 | **Santander CIB** | Spring Insight Programme (Social mobility) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/santander-cib-spring-insight-programme/?ref=github) |
-| **DRW** | Discover DRW | Markets & trading | ~15 Dec 2026 | – | [Details](https://veletafinance.com/internships/drw-discover-drw/?ref=github) |
-| **RBC Capital Markets** | 2027 Spring Insight Programme | Investment banking | ~15 Dec 2026 | – | [Details](https://veletafinance.com/internships/rbc-capital-markets-2027-spring-insight-programme/?ref=github) |
 | **Rede Partners** | Spring into Rede Insight Programme 2027 | Investment banking | ~16 Dec 2026 | – | [Details](https://veletafinance.com/internships/rede-partners-spring-into-rede-insight-programme-2027/?ref=github) |
 | **Barings** | 2027 See the Possibilities Programme | Asset management | ~13 Jan 2027 | – | [Details](https://veletafinance.com/internships/barings-2027-see-the-possibilities-programme/?ref=github) |
 | **IMC Trading** | Launchpad Programme, Trading | Markets & trading | ~16 Jan 2027 | – | [Details](https://veletafinance.com/internships/imc-trading-launchpad-programme-trading/?ref=github) |
