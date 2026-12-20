@@ -2,7 +2,7 @@
 
 Every UK finance **spring week** and **summer internship** we track: investment banks, boutiques, asset managers, hedge funds, private equity and trading firms. Opening dates, deadlines and links, updated every day from [Veleta Finance](https://veletafinance.com/?ref=github).
 
-**259 programmes** · 48 open now · 39 opening soon · last checked 18 Dec 2026
+**259 programmes** · 49 open now · 37 opening soon · last checked 18 Dec 2026
 
 - Dates marked `~` are estimates based on when the programme opened last year.
 - Many firms review applications on a rolling basis, so apply soon after a programme opens.
@@ -91,7 +91,6 @@ Usually for penultimate-year students.
 
 | Firm | Programme | Sector | Opens | Closes | Link |
 |---|---|---|---|---|---|
-| **Zeus Capital** | Zeus 2027 Internship | Investment banking | Open now | 18 Dec 2026 | [Details](https://veletafinance.com/internships/zeus-capital-zeus-2027-internship/?ref=github) |
 | **Fidelity International** | Summer Internship Programme 2027 | Asset management | Open now | 20 Dec 2026 | [Details](https://veletafinance.com/internships/fidelity-international-summer-internship-programme-2027/?ref=github) |
 | **Lloyds Banking Group** | Summer Internship 2027 | Investment banking | Open now | 20 Dec 2026 | [Details](https://veletafinance.com/internships/lloyds-banking-group-summer-internship-2027/?ref=github) |
 | **M&G** | 2027 Summer Internship | Asset management | Open now | 31 Dec 2026 | [Details](https://veletafinance.com/internships/m-and-g-2027-summer-internship/?ref=github) |
@@ -101,6 +100,7 @@ Usually for penultimate-year students.
 | **Teza Technologies** | 2027 Quantitative Research Internship | Markets & trading | Open now | 28 Feb 2027 | [Details](https://veletafinance.com/internships/teza-technologies-2027-quantitative-research-internship/?ref=github) |
 | **Brevan Howard** | 2027 Summer Internship Program | Hedge funds | Open now | 30 Apr 2027 | [Details](https://veletafinance.com/internships/brevan-howard-2027-summer-internship-program/?ref=github) |
 | **Aspect Capital** | Short Term Research Intern | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/aspect-capital-short-term-research-intern/?ref=github) |
+| **BGF** | 2027 Summer Internship Programme | Private capital | Open now | – | [Details](https://veletafinance.com/internships/bgf-2027-summer-internship-programme/?ref=github) |
 | **Burford Capital** | Summer Analyst Internship 2027 | Private capital | Open now | – | [Details](https://veletafinance.com/internships/burford-capital-summer-analyst-internship-2027/?ref=github) |
 | **Caxton Associates** | 2027 Summer Internship Programme | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/caxton-associates-2027-summer-internship-programme/?ref=github) |
 | **Citi** | Summer Analyst 2027 | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/citi-summer-analyst-2027/?ref=github) |
@@ -113,12 +113,11 @@ Usually for penultimate-year students.
 | **Leerink Partners** | 2027 Investment Banking Summer Analyst Program | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/leerink-partners-2027-investment-banking-summer-analyst-program/?ref=github) |
 | **RBC Capital Markets** | 2027 Summer Analyst | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/rbc-capital-markets-2027-summer-analyst/?ref=github) |
 | **Rokos Capital Management** | RCM Internship Programme 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/rokos-capital-management-rcm-internship-programme-2027/?ref=github) |
+| **Sona Asset Management** | Summer Intern Programme 2027 | Private capital | Open now | – | [Details](https://veletafinance.com/internships/sona-asset-management-summer-intern-programme-2027/?ref=github) |
 | **Soros Fund Management** | Investment Intern, Summer 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/soros-fund-management-investment-intern-summer-2027/?ref=github) |
 | **State Street** | eFX Summer Internship 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/state-street-efx-summer-internship-2027/?ref=github) |
 | **Stifel** | Investment Banking Summer Intern 2027 | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/stifel-investment-banking-summer-intern-2027/?ref=github) |
 | **Tudor Group** | Summer Internship 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/tudor-group-summer-internship-2027/?ref=github) |
-| **BGF** | 2027 Summer Internship Programme | Private capital | ~19 Dec 2026 | – | [Details](https://veletafinance.com/internships/bgf-2027-summer-internship-programme/?ref=github) |
-| **Sona Asset Management** | Summer Intern Programme 2027 | Private capital | ~19 Dec 2026 | – | [Details](https://veletafinance.com/internships/sona-asset-management-summer-intern-programme-2027/?ref=github) |
 | **LMR Partners** | Investments Summer Internship 2027 | Hedge funds | ~30 Dec 2026 | – | [Details](https://veletafinance.com/internships/lmr-partners-investments-summer-internship-2027/?ref=github) |
 | **Houlihan Lokey** | Summer Financial Analyst, Manchester | Investment banking | ~5 Jan 2027 | – | [Details](https://veletafinance.com/internships/houlihan-lokey-summer-financial-analyst-manchester/?ref=github) |
 | **Berenberg** | Summer Internship 2027 | Investment banking | ~16 Jan 2027 | – | [Details](https://veletafinance.com/internships/berenberg-summer-internship-2027/?ref=github) |
@@ -250,6 +249,7 @@ Usually for penultimate-year students.
 | **Synthesis** | Quantitative Research Intern (Summer 2027) | Hedge funds | Closed | 7 Dec 2026 | [Details](https://veletafinance.com/internships/synthesis-quantitative-research-intern-summer-2027/?ref=github) |
 | **Tower Research Capital** | Quantitative Trader/Researcher Summer Internship | Markets & trading | Closed | 7 Dec 2026 | [Details](https://veletafinance.com/internships/tower-research-capital-quantitative-trader-researcher-summer-internship/?ref=github) |
 | **Virtu Financial** | 2027 Internship, Quantitative Trading | Markets & trading | Closed | 7 Dec 2026 | [Details](https://veletafinance.com/internships/virtu-financial-2027-internship-quantitative-trading/?ref=github) |
+| **Zeus Capital** | Zeus 2027 Internship | Investment banking | Closed | 18 Dec 2026 | [Details](https://veletafinance.com/internships/zeus-capital-zeus-2027-internship/?ref=github) |
 | **Aberdeen** | Summer Internship 2027 | Asset management | Closed | – | [Details](https://veletafinance.com/internships/aberdeen-summer-internship-2027/?ref=github) |
 | **AllianceBernstein** | Investments Summer Intern 2027 | Asset management | Closed | – | [Details](https://veletafinance.com/internships/alliancebernstein-investments-summer-intern-2027/?ref=github) |
 | **Balyasny** | Quantitative Researcher Summer Internship | Hedge funds | Closed | – | [Details](https://veletafinance.com/internships/balyasny-quantitative-researcher-summer-internship/?ref=github) |
