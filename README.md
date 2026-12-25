@@ -2,7 +2,7 @@
 
 Every UK finance **spring week** and **summer internship** we track: investment banks, boutiques, asset managers, hedge funds, private equity and trading firms. Opening dates, deadlines and links, updated every day from [Veleta Finance](https://veletafinance.com/?ref=github).
 
-**259 programmes** · 45 open now · 37 opening soon · last checked 18 Dec 2026
+**259 programmes** · 46 open now · 36 opening soon · last checked 25 Dec 2026
 
 - Dates marked `~` are estimates based on when the programme opened last year.
 - Many firms review applications on a rolling basis, so apply soon after a programme opens.
@@ -33,6 +33,7 @@ For first-year students (or second-years on four-year courses).
 | **Citi** | Black Heritage Insight Programme (Black Heritage) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/citi-black-heritage-insight-programme/?ref=github) |
 | **Dare** | Spring Insight Week 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/dare-spring-insight-week-2027/?ref=github) |
 | **GIC** | GIC INSPIRES Women Mentorship Programme (Women) | Asset management | Open now | – | [Details](https://veletafinance.com/internships/gic-gic-inspires-women-mentorship-programme/?ref=github) |
+| **Hudson River Trading** | Explore HRT | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/hudson-river-trading-explore-hrt/?ref=github) |
 | **Maven Securities** | Trading Spring Week | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/maven-securities-trading-spring-week/?ref=github) |
 | **Perella Weinberg** | 2027 Advisory Prep Programme (BAME/LGBT/Women) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/perella-weinberg-2027-advisory-prep-programme/?ref=github) |
 | **RBC Capital Markets** | STEM into Spring (STEM or diversity organisation) | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/rbc-capital-markets-stem-into-spring/?ref=github) |
@@ -44,7 +45,6 @@ For first-year students (or second-years on four-year courses).
 | **Glencore** | 2027 Commodities Spring Week | Markets & trading | ~23 Jan 2027 | – | [Details](https://veletafinance.com/internships/glencore-2027-commodities-spring-week/?ref=github) |
 | **PJT Partners** | 2027 Spring Insight Programme | Investment banking | ~23 Jan 2027 | – | [Details](https://veletafinance.com/internships/pjt-partners-2027-spring-insight-programme/?ref=github) |
 | **Ares Management** | Exploring Ares: Diversity in Alternative Investing (Diversity) | Private capital | ~2 Feb 2027 | – | [Details](https://veletafinance.com/internships/ares-management-exploring-ares-diversity-in-alternative-investing/?ref=github) |
-| **Hudson River Trading** | Explore HRT | Markets & trading | ~6 Feb 2027 | – | [Details](https://veletafinance.com/internships/hudson-river-trading-explore-hrt/?ref=github) |
 | **Millennium** | Meet Millennium | Hedge funds | ~10 Feb 2027 | – | [Details](https://veletafinance.com/internships/millennium-meet-millennium/?ref=github) |
 | **Legal & General** | Spring Start 2027 (Women) | Asset management | ~18 Feb 2027 | – | [Details](https://veletafinance.com/internships/legal-and-general-spring-start-2027/?ref=github) |
 | **PIMCO** | PIMCO Prep 2027 | Asset management | ~25 Feb 2027 | – | [Details](https://veletafinance.com/internships/pimco-pimco-prep-2027/?ref=github) |
