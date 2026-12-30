@@ -2,7 +2,7 @@
 
 Every UK finance **spring week** and **summer internship** we track: investment banks, boutiques, asset managers, hedge funds, private equity and trading firms. Opening dates, deadlines and links, updated every day from [Veleta Finance](https://veletafinance.com/?ref=github).
 
-**259 programmes** · 45 open now · 36 opening soon · last checked 25 Dec 2026
+**259 programmes** · 44 open now · 36 opening soon · last checked 25 Dec 2026
 
 - Dates marked `~` are estimates based on when the programme opened last year.
 - Many firms review applications on a rolling basis, so apply soon after a programme opens.
@@ -101,7 +101,6 @@ Usually for penultimate-year students.
 | **BGF** | 2027 Summer Internship Programme | Private capital | Open now | – | [Details](https://veletafinance.com/internships/bgf-2027-summer-internship-programme/?ref=github) |
 | **Burford Capital** | Summer Analyst Internship 2027 | Private capital | Open now | – | [Details](https://veletafinance.com/internships/burford-capital-summer-analyst-internship-2027/?ref=github) |
 | **Caxton Associates** | 2027 Summer Internship Programme | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/caxton-associates-2027-summer-internship-programme/?ref=github) |
-| **Citi** | Summer Analyst 2027 | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/citi-summer-analyst-2027/?ref=github) |
 | **Columbia Threadneedle** | Investments Internship 2027 | Asset management | Open now | – | [Details](https://veletafinance.com/internships/columbia-threadneedle-investments-internship-2027/?ref=github) |
 | **D.E. Shaw** | DESIM Investment Management Intern, Summer 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/d-e-shaw-desim-investment-management-intern-summer-2027/?ref=github) |
 | **Dare** | Trading Summer Internship 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/dare-trading-summer-internship-2027/?ref=github) |
@@ -251,6 +250,7 @@ Usually for penultimate-year students.
 | **AllianceBernstein** | Investments Summer Intern 2027 | Asset management | Closed | – | [Details](https://veletafinance.com/internships/alliancebernstein-investments-summer-intern-2027/?ref=github) |
 | **Balyasny** | Quantitative Researcher Summer Internship | Hedge funds | Closed | – | [Details](https://veletafinance.com/internships/balyasny-quantitative-researcher-summer-internship/?ref=github) |
 | **Capstone** | Summer 2027 Investment Internship | Private capital | Closed | – | [Details](https://veletafinance.com/internships/capstone-summer-2027-investment-internship/?ref=github) |
+| **Citi** | Summer Analyst 2027 | Investment banking | Closed | – | [Details](https://veletafinance.com/internships/citi-summer-analyst-2027/?ref=github) |
 | **DRW** | Quantitative Trading Analyst Intern 2027 | Markets & trading | Closed | – | [Details](https://veletafinance.com/internships/drw-quantitative-trading-analyst-intern-2027/?ref=github) |
 | **DV Trading** | Trading Intern, Summer 2027 | Markets & trading | Closed | – | [Details](https://veletafinance.com/internships/dv-trading-trading-intern-summer-2027/?ref=github) |
 | **Da Vinci Trading** | 2027 Quant Trading Intern | Markets & trading | Closed | – | [Details](https://veletafinance.com/internships/da-vinci-trading-2027-quant-trading-intern/?ref=github) |
