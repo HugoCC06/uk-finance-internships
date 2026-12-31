@@ -2,7 +2,7 @@
 
 Every UK finance **spring week** and **summer internship** we track: investment banks, boutiques, asset managers, hedge funds, private equity and trading firms. Opening dates, deadlines and links, updated every day from [Veleta Finance](https://veletafinance.com/?ref=github).
 
-**259 programmes** · 44 open now · 36 opening soon · last checked 25 Dec 2026
+**259 programmes** · 45 open now · 35 opening soon · last checked 25 Dec 2026
 
 - Dates marked `~` are estimates based on when the programme opened last year.
 - Many firms review applications on a rolling basis, so apply soon after a programme opens.
@@ -106,13 +106,13 @@ Usually for penultimate-year students.
 | **Dare** | Trading Summer Internship 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/dare-trading-summer-internship-2027/?ref=github) |
 | **ExodusPoint** | Fixed Income Internship, Summer 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/exoduspoint-fixed-income-internship-summer-2027/?ref=github) |
 | **Hayfin Capital Management** | Summer Intern 2027 | Private capital | Open now | – | [Details](https://veletafinance.com/internships/hayfin-capital-management-summer-intern-2027/?ref=github) |
+| **LMR Partners** | Investments Summer Internship 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/lmr-partners-investments-summer-internship-2027/?ref=github) |
 | **Leerink Partners** | 2027 Investment Banking Summer Analyst Program | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/leerink-partners-2027-investment-banking-summer-analyst-program/?ref=github) |
 | **Rokos Capital Management** | RCM Internship Programme 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/rokos-capital-management-rcm-internship-programme-2027/?ref=github) |
 | **Sona Asset Management** | Summer Intern Programme 2027 | Private capital | Open now | – | [Details](https://veletafinance.com/internships/sona-asset-management-summer-intern-programme-2027/?ref=github) |
 | **State Street** | eFX Summer Internship 2027 | Markets & trading | Open now | – | [Details](https://veletafinance.com/internships/state-street-efx-summer-internship-2027/?ref=github) |
 | **Stifel** | Investment Banking Summer Intern 2027 | Investment banking | Open now | – | [Details](https://veletafinance.com/internships/stifel-investment-banking-summer-intern-2027/?ref=github) |
 | **Tudor Group** | Summer Internship 2027 | Hedge funds | Open now | – | [Details](https://veletafinance.com/internships/tudor-group-summer-internship-2027/?ref=github) |
-| **LMR Partners** | Investments Summer Internship 2027 | Hedge funds | ~30 Dec 2026 | – | [Details](https://veletafinance.com/internships/lmr-partners-investments-summer-internship-2027/?ref=github) |
 | **Houlihan Lokey** | Summer Financial Analyst, Manchester | Investment banking | ~5 Jan 2027 | – | [Details](https://veletafinance.com/internships/houlihan-lokey-summer-financial-analyst-manchester/?ref=github) |
 | **Berenberg** | Summer Internship 2027 | Investment banking | ~16 Jan 2027 | – | [Details](https://veletafinance.com/internships/berenberg-summer-internship-2027/?ref=github) |
 | **IMC Trading** | Women in Trading | Markets & trading | ~16 Jan 2027 | – | [Details](https://veletafinance.com/internships/imc-trading-women-in-trading/?ref=github) |
